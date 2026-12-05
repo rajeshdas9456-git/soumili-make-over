@@ -1,0 +1,124 @@
+[
+  {
+    "id": "pkg-1",
+    "name": "Classic Bridal Elegance",
+    "category": "Bridal",
+    "price": 25000,
+    "duration": "3.5 Hours",
+    "description": "A refined traditional bridal makeover utilizing international luxury HD cosmetics by Soumili's Makeover.",
+    "features": [
+      "Complete HD Waterproof Face Base",
+      "Premium Mink Lashes Application",
+      "Bridal Hair Styling & Bun Ornaments",
+      "Dupatta Setting & Heavy Jewelry Fixing",
+      "Complimentary Mini Touch-up Kit"
+    ],
+    "image_url": "",
+    "is_featured": false,
+    "is_published": true,
+    "display_order": 1,
+    "created_at": "2026-11-16T07:48:01.632Z"
+  },
+  {
+    "id": "pkg-2",
+    "name": "Couture HD Bridal Makeup",
+    "category": "Bridal",
+    "price": 35000,
+    "duration": "4 Hours",
+    "description": "Our signature sought-after bridal experience with high-definition camera readiness by Soumili.",
+    "features": [
+      "Pre-Bridal Luxury Collagen Skin Prep",
+      "Ultra HD 4K Seamless Waterproof Base",
+      "Artisanal Eye Artistry & 3D Mink Lashes",
+      "Intricate Bridal Hair Design & Real Flowers Setting",
+      "Double Dupatta Draping & Royal Jewelry Fitting",
+      "Full Size Touch-up Kit with Lipstick Sample"
+    ],
+    "image_url": "",
+    "is_featured": true,
+    "is_published": true,
+    "display_order": 2,
+    "created_at": "2026-11-16T07:48:01.632Z"
+  },
+  {
+    "id": "pkg-3",
+    "name": "Royal Airbrush Bridal Makeup",
+    "category": "Bridal",
+    "price": 45000,
+    "duration": "4.5 Hours",
+    "description": "The pinnacle of luxury makeup artistry with weightless, poreless Temptu Airbrush precision.",
+    "features": [
+      "Exclusive Temptu 24-Hour Silicone Airbrush Base",
+      "Sweatproof, Waterproof & Cry-Proof Technology",
+      "Bespoke Eye Design with Swarovski Crystal Accents",
+      "Master Bridal Coiffure & Veil Architecture",
+      "Full Draping, Jewellery, and Neck/Shoulder Highlighting",
+      "Artist Accompaniment for Ceremony Touch-ups"
+    ],
+    "image_url": "",
+    "is_featured": true,
+    "is_published": true,
+    "display_order": 3,
+    "created_at": "2026-11-16T07:48:01.632Z"
+  },
+  {
+    "id": "pkg-4",
+    "name": "Engagement & Sagan Glam",
+    "category": "Engagement",
+    "price": 18000,
+    "duration": "2.5 Hours",
+    "description": "Soft-focus, romantic, and dreamy styling customized for ring ceremonies and daytime functions.",
+    "features": [
+      "Luminous Satin Skin Preparation",
+      "Soft Pastel / Pink Smokey Eyes",
+      "Delicate Faux Lash Accents",
+      "Boho-Chic Textured Braids or Soft Curls",
+      "Dupatta/Gown Draping Assistance"
+    ],
+    "image_url": "",
+    "is_featured": false,
+    "is_published": true,
+    "display_order": 4,
+    "created_at": "2026-11-16T07:48:01.632Z"
+  },
+  {
+    "id": "pkg-5",
+    "name": "Red-Carpet Reception Glam",
+    "category": "Reception",
+    "price": 22000,
+    "duration": "3 Hours",
+    "description": "Glamorous and sultry evening looks crafted to captivate under reception stage spotlights.",
+    "features": [
+      "Sculpted 3D Contour & Candlelight Glow",
+      "Dramatic Evening Eye Makeup & Winged Precision",
+      "Velvet Matte or Lacquer Lips",
+      "Hollywood Waves or Polished Chignon",
+      "Decolletage Illuminator and Body Buffing"
+    ],
+    "image_url": "",
+    "is_featured": false,
+    "is_published": true,
+    "display_order": 5,
+    "created_at": "2026-11-16T07:48:01.632Z"
+  },
+  {
+    "id": "pkg-6",
+    "name": "Celebrity Party & Sangeet Makeup",
+    "category": "Party",
+    "price": 12000,
+    "duration": "2 Hours",
+    "description": "High-energy party makeup designed to withstand all night dancing without budging.",
+    "features": [
+      "Flawless Medium-to-Full Coverage Base",
+      "Shimmer or Glitter Pop Eye Artistry",
+      "Natural Volume Lash Enhancement",
+      "Modern Blowout, Ponytail or Messy Bun",
+      "Saree / Sangeet Outfit Draping"
+    ],
+    "image_url": "",
+    "is_featured": false,
+    "is_published": true,
+    "display_order": 6,
+    "created_at": "2026-11-16T07:48:01.632Z"
+  }
+]

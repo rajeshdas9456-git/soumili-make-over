@@ -1,0 +1,41 @@
+[
+  {
+    "id": "test-1",
+    "client_name": "Ananya Singhania",
+    "event_type": "Destination Wedding",
+    "event_date": "Recent",
+    "rating": 5,
+    "quote": "Soumili is an absolute magician! My wedding makeup looked as immaculate after seven hours of pheras as it did when she first applied it. Soumili's Makeover is pure luxury and perfection.",
+    "avatar_url": "",
+    "is_published": true,
+    "is_featured": true,
+    "display_order": 1,
+    "created_at": "2026-11-16T07:48:01.637Z"
+  },
+  {
+    "id": "test-2",
+    "client_name": "Meera Kapoor",
+    "event_type": "Reception & Sangeet",
+    "event_date": "Recent",
+    "rating": 5,
+    "quote": "Booking Soumili's Makeover was hands down the best decision of my entire wedding journey. Her airbrush technique gave me pure porcelain skin without feeling cakey or heavy.",
+    "avatar_url": "",
+    "is_published": true,
+    "is_featured": true,
+    "display_order": 2,
+    "created_at": "2026-11-16T07:48:01.637Z"
+  },
+  {
+    "id": "test-3",
+    "client_name": "Dr. Riya Sen",
+    "event_type": "Royal Wedding",
+    "event_date": "Recent",
+    "rating": 5,
+    "quote": "I rarely wear makeup in daily life and was terrified of looking unrecognizable. Soumili enhanced my natural beauty with divine elegance. Truly the highest tier of bridal artistry!",
+    "avatar_url": "",
+    "is_published": true,
+    "is_featured": true,
+    "display_order": 3,
+    "created_at": "2026-11-16T07:48:01.637Z"
+  }
+]
