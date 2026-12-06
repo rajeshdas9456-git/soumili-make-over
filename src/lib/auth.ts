@@ -2,7 +2,7 @@ import { cookies } from 'next/headers';
 import crypto from 'crypto';
 
 const ADMIN_EMAIL = process.env.ADMIN_EMAIL || 'admin@aurabridal.com';
-const ADMIN_PASSWORD = process.env.ADMIN_PASSWORD || 'AuraBridalMaster2026!';
+const ADMIN_PASSWORD = process.env.ADMIN_PASSWORD || 'soumili@123@dey';
 const SECRET = process.env.ADMIN_JWT_SECRET || 'luxury-bridal-secret-salt-3849182390';
 
 // Simple, tamper-proof session token generator without external C-bindings
